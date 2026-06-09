@@ -1,0 +1,28 @@
+# Local agent and editor state
+.claude/
+.codex/
+.agents/
+
+# Temporary repository inspections
+_inspect_*/
+
+# Network diagnostics and runtime logs
+*.log
+*.jsonl
+proxy-*.out
+proxy-*.err
+curl_output_*.txt
+
+# Common generated/cache files
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# OS metadata
+Thumbs.db
+.DS_Store
