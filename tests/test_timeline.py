@@ -3,6 +3,8 @@ import subprocess
 import unittest
 from pathlib import Path
 
+from PIL import Image
+
 
 PROJECT = Path(__file__).resolve().parents[1]
 VIDEO_ASSETS = (
@@ -19,6 +21,14 @@ VIDEO_ASSETS = (
     "rothenburg.mp4",
     "giethoorn.mp4",
     "airplane.mp4",
+)
+HOST_ASSETS = ("host-mic.png", "host-one.png", "host-emphasis.png", "host-cta.png")
+INSERT_ASSETS = (
+    "kinderdijk-windmills.jpg",
+    "berlin-new-museum.jpg",
+    "heidelberg-autumn.jpg",
+    "dutch-herring.jpg",
+    "chinese-seven-dishes.jpg",
 )
 
 
@@ -61,6 +71,29 @@ class TimelineTests(unittest.TestCase):
             self.assertEqual(1080, stream["width"])
             self.assertEqual(1920, stream["height"])
             self.assertEqual("30/1", stream["r_frame_rate"])
+
+    def test_generated_assets(self):
+        for filename in HOST_ASSETS:
+            path = PROJECT / "assets" / "host" / filename
+            self.assertTrue(path.exists(), f"missing host asset: {filename}")
+            with Image.open(path) as image:
+                self.assertEqual("RGBA", image.mode)
+                alpha = image.getchannel("A")
+                self.assertEqual(0, alpha.getpixel((0, 0)))
+                self.assertEqual(0, alpha.getpixel((image.width - 1, image.height - 1)))
+                bbox = alpha.getbbox()
+                self.assertIsNotNone(bbox)
+                coverage = sum(1 for value in alpha.getdata() if value > 16) / (image.width * image.height)
+                self.assertGreater(coverage, 0.2)
+                self.assertLess(coverage, 0.85)
+
+        for filename in INSERT_ASSETS:
+            path = PROJECT / "assets" / "inserts" / filename
+            self.assertTrue(path.exists(), f"missing insert asset: {filename}")
+            with Image.open(path) as image:
+                self.assertGreaterEqual(image.width, 1024)
+                self.assertGreaterEqual(image.height, 1536)
+                self.assertGreater(image.height, image.width)
 
 
 if __name__ == "__main__":
