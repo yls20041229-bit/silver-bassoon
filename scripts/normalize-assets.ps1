@@ -40,6 +40,7 @@ foreach ($entry in $assets.GetEnumerator()) {
 
     & ffmpeg -loglevel error -y -i $source `
         -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -r 30 `
+        -g 30 -keyint_min 30 -sc_threshold 0 -movflags +faststart `
         -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" `
         -c:a aac -b:a 128k -ar 48000 $destination
 

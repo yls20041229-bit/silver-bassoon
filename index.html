@@ -81,7 +81,7 @@
         <div class="scene-content">
           <div class="eyebrow enter">下半年稀缺席位</div>
           <div class="scarcity-card enter"><div class="big">13天</div><div class="small">正国庆班期<br><span class="gold">仅余少量位置</span></div></div>
-          <div class="hero-copy enter"><h2>深度游<br><span class="gold">不是走马观花</span></h2></div>
+          <div class="hero-copy right enter"><h2>深度游<br><span class="gold">不是走马观花</span></h2></div>
           <img class="host left enter" src="assets/host/host-one.png" alt="哪吒动画主持人比一" />
         </div>
       </section>
@@ -205,7 +205,7 @@
 
       function push(oldScene, newScene, time, duration) {
         tl.to(oldScene, { x: -1080, duration: duration, ease: "power3.inOut" }, time);
-        tl.fromTo(newScene, { x: 1080, opacity: 1 }, { x: 0, duration: duration, ease: "power3.inOut", immediateRender: false }, time);
+        tl.fromTo(newScene, { x: 1080, opacity: 1 }, { x: 0, opacity: 1, duration: duration, ease: "power3.inOut", immediateRender: false }, time);
         tl.set(oldScene, { opacity: 0, x: 0 }, time + duration);
       }
 
