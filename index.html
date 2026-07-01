@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * { box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #15120f; }
+      body { font-family: Arial, sans-serif; color: #fff5de; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #15120f; }
+      .scene { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: hidden; background-color: #15120f; }
+      .scene:not(#scene-1) { opacity: 0; }
+      .scene-content { position: relative; display: flex; flex-direction: column; width: 100%; height: 100%; padding: 92px 72px 300px; gap: 28px; box-sizing: border-box; }
+      .host-scene { background: radial-gradient(circle at 18% 18%, rgba(169,21,24,.55), rgba(21,18,15,0) 42%), #15120f; }
+      .host-scene::after { content: ""; position: absolute; inset: 0; opacity: .2; background-image: radial-gradient(circle, #f3c75f 1.5px, rgba(243,199,95,0) 1.5px); background-size: 34px 34px; }
+      .host { position: absolute; z-index: 3; width: 660px; max-height: 1540px; object-fit: contain; bottom: 210px; right: -48px; filter: drop-shadow(0 28px 34px rgba(0,0,0,.5)); will-change: transform, opacity; }
+      .host.left { left: -58px; right: auto; }
+      .eyebrow { position: relative; z-index: 5; align-self: flex-start; padding: 13px 22px; border-radius: 999px; color: #15120f; background: #f3c75f; font-size: 28px; font-weight: 900; letter-spacing: .08em; }
+      .hero-copy { position: relative; z-index: 5; width: 58%; margin-top: 42px; }
+      .hero-copy.right { margin-left: auto; text-align: right; }
+      .hero-copy h1, .hero-copy h2 { margin: 0; font-size: 86px; line-height: 1.05; font-weight: 900; letter-spacing: -.04em; text-shadow: 0 7px 22px rgba(0,0,0,.45); }
+      .hero-copy h2 { font-size: 70px; }
+      .hero-copy p { margin: 24px 0 0; color: #fff5de; font-size: 37px; line-height: 1.5; font-weight: 350; }
+      .gold { color: #f3c75f; }
+      .red { color: #ff5257; }
+      .rule { position: relative; z-index: 5; width: 220px; height: 8px; border-radius: 8px; background: #f3c75f; transform-origin: left center; }
+      .map-board { position: absolute; z-index: 2; left: 64px; bottom: 500px; width: 510px; height: 620px; border: 3px solid rgba(243,199,95,.7); border-radius: 42px; background: rgba(21,18,15,.72); box-shadow: inset 0 0 90px rgba(169,21,24,.25), 0 30px 70px rgba(0,0,0,.35); }
+      .map-board::before { content: "EUROPE"; position: absolute; left: 34px; top: 30px; font: 900 76px/1 Arial Black, sans-serif; color: rgba(243,199,95,.09); transform: rotate(-8deg); }
+      .map-country { position: absolute; padding: 10px 16px; color: #fff5de; border: 2px solid rgba(243,199,95,.55); border-radius: 16px; background: rgba(169,21,24,.72); font-size: 32px; font-weight: 900; }
+      .map-country:nth-child(1) { left: 54px; top: 158px; }
+      .map-country:nth-child(2) { right: 42px; top: 245px; }
+      .map-country:nth-child(3) { left: 116px; top: 340px; }
+      .map-country:nth-child(4) { right: 62px; top: 438px; }
+      .scarcity-card { position: relative; z-index: 6; width: 54%; margin-left: auto; margin-top: 38px; padding: 42px 38px; border: 2px solid rgba(243,199,95,.68); border-radius: 30px; background: rgba(21,18,15,.86); box-shadow: 0 24px 80px rgba(0,0,0,.42); }
+      .scarcity-card .big { font: 900 92px/1 Arial Black, Arial, sans-serif; color: #f3c75f; font-variant-numeric: tabular-nums; }
+      .scarcity-card .small { margin-top: 16px; font-size: 38px; line-height: 1.35; font-weight: 800; }
+      .scenic { background-color: #15120f; }
+      .shot { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; overflow: hidden; background: #15120f; will-change: transform, opacity, filter; }
+      .shot video, .shot img { width: 100%; height: 100%; object-fit: cover; }
+      .shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(21,18,15,.06) 46%, rgba(21,18,15,.86) 100%); }
+      .scene-top { position: absolute; z-index: 8; top: 86px; left: 64px; right: 64px; display: flex; align-items: flex-start; justify-content: space-between; }
+      .location { padding: 11px 18px; border-radius: 999px; color: #15120f; background: #f3c75f; font-size: 27px; font-weight: 900; }
+      .scene-stat { max-width: 720px; text-align: right; color: #fff5de; font-size: 62px; line-height: 1.05; font-weight: 900; text-shadow: 0 4px 18px rgba(0,0,0,.62); }
+      .scene-stat .huge { color: #f3c75f; font: 900 118px/1 Arial Black, Arial, sans-serif; font-variant-numeric: tabular-nums; }
+      .feature-panel { position: absolute; z-index: 8; top: 110px; left: 60px; right: 60px; padding: 26px 34px; border-radius: 28px; background: rgba(21,18,15,.82); border: 2px solid rgba(243,199,95,.58); text-align: center; }
+      .feature-panel strong { display: block; color: #f3c75f; font-size: 96px; line-height: 1; font-weight: 900; letter-spacing: -.04em; }
+      .feature-panel span { display: block; margin-top: 12px; font-size: 29px; font-weight: 700; letter-spacing: .08em; }
+      .food-card, .proof-card { position: absolute; z-index: 7; width: 390px; height: 500px; overflow: hidden; border: 5px solid #f3c75f; border-radius: 28px; background: #15120f; box-shadow: 0 24px 70px rgba(0,0,0,.5); opacity: 0; }
+      .food-card { right: 62px; top: 330px; }
+      .food-card img, .food-card video, .proof-card video { width: 100%; height: 100%; object-fit: cover; }
+      .food-label { position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 12px 16px; border-radius: 14px; background: rgba(21,18,15,.84); text-align: center; font-size: 30px; font-weight: 900; }
+      .proof-card { left: 64px; top: 344px; width: 430px; height: 560px; }
+      .standards { position: absolute; z-index: 7; right: 58px; top: 310px; width: 510px; display: grid; gap: 16px; }
+      .standard { padding: 20px 24px; border-radius: 20px; background: rgba(21,18,15,.84); border: 2px solid rgba(243,199,95,.52); font-size: 36px; font-weight: 900; }
+      .price { position: absolute; z-index: 7; right: 58px; top: 760px; color: #f3c75f; font: 900 108px/1 Arial Black, Arial, sans-serif; text-shadow: 0 10px 28px rgba(0,0,0,.62); font-variant-numeric: tabular-nums; }
+      .cta-heart { position: absolute; z-index: 6; right: 82px; top: 470px; width: 260px; height: 230px; }
+      .heart { position: absolute; left: 60px; top: 28px; width: 140px; height: 140px; background: #ff3e46; transform: rotate(45deg); border-radius: 22px 0 28px 0; filter: drop-shadow(0 18px 30px rgba(255,62,70,.36)); }
+      .heart::before, .heart::after { content: ""; position: absolute; width: 140px; height: 140px; border-radius: 50%; background: #ff3e46; }
+      .heart::before { left: -70px; top: 0; }
+      .heart::after { left: 0; top: -70px; }
+      .caption { position: absolute; z-index: 30; left: 62px; right: 62px; bottom: 292px; min-height: 128px; padding: 24px 30px; display: flex; align-items: center; justify-content: center; border-radius: 28px; background: rgba(21,18,15,.82); border: 2px solid rgba(243,199,95,.26); box-shadow: 0 14px 44px rgba(0,0,0,.42); color: #fff5de; text-align: center; font-size: 48px; line-height: 1.35; font-weight: 800; letter-spacing: -.02em; opacity: 0; }
+      .caption b { color: #f3c75f; font-weight: 900; }
+      .caption .impact { display: inline-block; color: #f3c75f; font-size: 1.16em; font-weight: 900; }
+      .tiny-note { position: absolute; z-index: 8; left: 66px; bottom: 455px; padding: 12px 18px; color: #fff5de; border-radius: 14px; background: rgba(169,21,24,.82); font-size: 28px; font-weight: 900; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="europe-tour" data-start="0" data-duration="86" data-width="1080" data-height="1920">
+      <section id="scene-1" class="scene host-scene">
+        <div class="scene-content">
+          <div class="eyebrow enter">正国庆班期 · 德荷比卢</div>
+          <div class="hero-copy enter"><h1>计划今年秋天去<br><span class="gold">德国 · 荷兰<br>比利时 · 卢森堡</span></h1></div>
+          <div class="rule enter"></div>
+          <div class="map-board enter"><span class="map-country enter">德国</span><span class="map-country enter">荷兰</span><span class="map-country enter">比利时</span><span class="map-country enter">卢森堡</span></div>
+          <img class="host enter" src="assets/host/host-mic.png" alt="哪吒动画主持人手持麦克风" />
+        </div>
+      </section>
+
+      <section id="scene-2" class="scene host-scene" style="opacity:0">
+        <div class="scene-content">
+          <div class="eyebrow enter">下半年稀缺席位</div>
+          <div class="scarcity-card enter"><div class="big">13天</div><div class="small">正国庆班期<br><span class="gold">仅余少量位置</span></div></div>
+          <div class="hero-copy enter"><h2>深度游<br><span class="gold">不是走马观花</span></h2></div>
+          <img class="host left enter" src="assets/host/host-one.png" alt="哪吒动画主持人比一" />
+        </div>
+      </section>
+
+      <section id="scene-3" class="scene scenic" style="opacity:0">
+        <div id="s3-1" class="shot"><video id="v-s3-air" data-start="13.382" data-duration="1.8" data-track-index="1" src="assets/video/airplane.mp4" muted playsinline></video></div>
+        <div id="s3-2" class="shot"><video id="v-s3-castle" data-start="15.182" data-duration="2.275" data-track-index="2" src="assets/video/neuschwanstein.mp4" muted playsinline></video></div>
+        <div id="s3-3" class="shot"><video id="v-s3-boat" data-start="17.457" data-duration="2.415" data-track-index="3" src="assets/video/giethoorn.mp4" muted playsinline></video></div>
+        <div id="s3-4" class="shot"><video id="v-s3-castle-repeat" data-start="19.872" data-duration="1.598" data-media-start="0.4" data-track-index="4" src="assets/video/neuschwanstein.mp4" muted playsinline></video></div>
+        <div class="scene-top enter"><span class="location">9月27日出发</span><div class="scene-stat"><span class="gold">北京直飞</span><br>全国可配联运</div></div>
+      </section>
+
+      <section id="scene-4" class="scene scenic" style="opacity:0">
+        <div id="s4-1" class="shot"><video id="v-s4-boat" data-start="21.47" data-duration="2.4" data-track-index="5" src="assets/video/giethoorn.mp4" muted playsinline></video></div>
+        <div id="s4-2" class="shot"><img src="assets/inserts/kinderdijk-windmills.jpg" alt="小孩堤防风车群" /></div>
+        <div id="s4-3" class="shot"><video id="v-s4-boat-repeat" data-start="26.67" data-duration="2.153" data-media-start="0.2" data-track-index="6" src="assets/video/giethoorn.mp4" muted playsinline></video></div>
+        <div class="scene-top enter"><span class="location">精致纯玩小团</span><div class="scene-stat"><span class="huge">20</span> 人<br>节奏更舒适</div></div>
+      </section>
+
+      <section id="scene-5" class="scene host-scene" style="opacity:0">
+        <div class="scene-content">
+          <div class="eyebrow enter">经典必看只是基础</div>
+          <div class="hero-copy right enter"><h2>羊角村游船<br>小孩堤防风车群</h2><p><span class="gold">真正的区别</span>，在接下来。</p></div>
+          <div class="rule enter" style="margin-left:auto"></div>
+          <img class="host left enter" src="assets/host/host-emphasis.png" alt="哪吒动画主持人强调卖点" />
+        </div>
+      </section>
+
+      <section id="scene-6" class="scene scenic" style="opacity:0">
+        <div id="s6-1" class="shot"><video id="v-s6-wurzburg" data-start="33.921" data-duration="2.45" data-track-index="7" src="assets/video/wurzburg.mp4" muted playsinline></video></div>
+        <div id="s6-2" class="shot"><img src="assets/inserts/berlin-new-museum.jpg" alt="柏林新博物馆内部" /></div>
+        <div id="s6-3" class="shot"><video id="v-s6-nuremberg" data-start="38.821" data-duration="2.5" data-track-index="8" src="assets/video/nuremberg.mp4" muted playsinline></video></div>
+        <div id="s6-4" class="shot"><video id="v-s6-steen" data-start="41.321" data-duration="2.527" data-track-index="9" src="assets/video/steen-castle.mp4" muted playsinline></video></div>
+        <div class="feature-panel enter"><strong>入内参观</strong><span>维尔茨堡宫 · 柏林新博物馆 · 纽伦堡城堡 · 斯滕城堡</span></div>
+      </section>
+
+      <section id="scene-7" class="scene scenic" style="opacity:0">
+        <div id="s7-1" class="shot"><video id="v-s7-vangogh1" data-start="43.848" data-duration="1.35" data-track-index="10" src="assets/video/van-gogh-1.mp4" muted playsinline></video></div>
+        <div id="s7-2" class="shot"><video id="v-s7-vangogh2" data-start="45.198" data-duration="2.4" data-track-index="11" src="assets/video/van-gogh-2.mp4" muted playsinline></video></div>
+        <div id="s7-3" class="shot"><video id="v-s7-beach" data-start="47.598" data-duration="4" data-track-index="12" src="assets/video/beach-cafe.mp4" muted playsinline></video></div>
+        <div id="s7-4" class="shot"><video id="v-s7-rothenburg" data-start="51.598" data-duration="3.6" data-track-index="13" src="assets/video/rothenburg.mp4" muted playsinline></video></div>
+        <div id="s7-5" class="shot"><img src="assets/inserts/heidelberg-autumn.jpg" alt="海德堡秋日街道" /></div>
+        <div class="scene-top enter"><span class="location">沉浸式体验</span><div class="scene-stat">与艺术大师<br><span class="gold">深度对话</span></div></div>
+        <div class="tiny-note enter">专业耳麦讲解 · 海滩咖啡 · 中古风情</div>
+      </section>
+
+      <section id="scene-8" class="scene host-scene" style="opacity:0">
+        <div class="scene-content">
+          <div class="eyebrow enter">吃住行一价全包</div>
+          <div class="hero-copy enter"><h2><span class="gold">全程含全餐</span><br>不退餐</h2><p>中式七菜一汤<br>德国猪肘 · 荷兰鲱鱼</p></div>
+          <img class="host enter" src="assets/host/host-meals.png" alt="哪吒动画主持人介绍餐食" />
+          <div id="food-pork" class="food-card"><video id="v-s8-pork" data-start="59.5" data-duration="3.2" data-track-index="14" src="assets/video/pork-knuckle.mp4" muted playsinline></video><span class="food-label">德国猪肘餐</span></div>
+          <div id="food-herring" class="food-card"><img src="assets/inserts/dutch-herring.jpg" alt="荷兰鲱鱼餐" /><span class="food-label">荷兰鲱鱼餐</span></div>
+          <div id="food-chinese" class="food-card"><img src="assets/inserts/chinese-seven-dishes.jpg" alt="中式七菜一汤" /><span class="food-label">中式七菜一汤</span></div>
+        </div>
+      </section>
+
+      <section id="scene-9" class="scene host-scene" style="opacity:0">
+        <div class="scene-content">
+          <div class="eyebrow enter">硬核标准 · 拒绝套路</div>
+          <div class="proof-card" id="proof-hotel"><video id="v-s9-hotel" data-start="68.9" data-duration="4.0" data-track-index="15" src="assets/video/hotel-lobby.mp4" muted playsinline></video></div>
+          <div class="proof-card" id="proof-bus"><video id="v-s9-bus" data-start="73.5" data-duration="4.0" data-track-index="16" src="assets/video/tour-bus.mp4" muted playsinline></video></div>
+          <div class="standards enter"><div class="standard">全程 <span class="gold">无购物</span></div><div class="standard">全程 <span class="gold">无自费</span></div><div class="standard">Booking 7.5+ 四星酒店</div></div>
+          <div class="price enter">¥38,800</div>
+          <img class="host left enter" src="assets/host/host-cta.png" alt="哪吒动画主持人点赞" />
+        </div>
+      </section>
+
+      <section id="scene-10" class="scene host-scene" style="opacity:0">
+        <div class="scene-content">
+          <div class="eyebrow enter">和好朋友一起出发</div>
+          <div class="hero-copy enter"><h1>感兴趣<br><span class="gold">点个小红心</span></h1><p>正国庆班期 · 仅余少量位置</p></div>
+          <div class="cta-heart enter"><span class="heart"></span></div>
+          <img class="host left enter" src="assets/host/host-final.png" alt="哪吒动画主持人指向点赞区" />
+        </div>
+      </section>
+
+      <div id="cap-0" class="caption">计划今年秋天去<b>德国、荷兰、比利时和卢森堡</b>的朋友，注意了！</div>
+      <div id="cap-1" class="caption">正国庆班期德荷比卢13天深度游，<b>仅余少量位置</b></div>
+      <div id="cap-2" class="caption"><span class="impact">9月27日出发</span>，正是西欧秋意最浓的时候</div>
+      <div id="cap-3" class="caption">海航<b>北京直飞</b>，全国都可以配联运</div>
+      <div id="cap-4" class="caption">安排的是<span class="impact">20人</span>精致纯玩小团，节奏更舒适</div>
+      <div id="cap-5" class="caption">羊角村运河游船、小孩堤防风车群等<b>经典必看</b></div>
+      <div id="cap-6" class="caption">四大高含金量景点，我们全部安排<span class="impact">入内参观</span></div>
+      <div id="cap-7" class="caption">梵高博物馆入内，加上<b>专业耳麦讲解</b></div>
+      <div id="cap-8" class="caption">海滩喝咖啡，在罗腾堡、海德堡漫步，感受<b>中古风情</b></div>
+      <div id="cap-9" class="caption">行程<span class="impact">一价全包</span>，全程含全餐不退餐</div>
+      <div id="cap-10" class="caption">中式七菜一汤，德国猪肘餐和荷兰鲱鱼餐</div>
+      <div id="cap-11" class="caption">全程<b>无购物、无自费</b></div>
+      <div id="cap-12" class="caption">Booking评分7.5分以上的<b>四星酒店</b></div>
+      <div id="cap-13" class="caption">一口价<span class="impact">38800元</span></div>
+      <div id="cap-14" class="caption">点个<b>小红心</b>，跟好朋友一块出行吧！</div>
+
+      <audio id="narration" data-start="0" data-duration="81.888" data-track-index="100" src="assets/audio/narration.wav" data-volume="1"></audio>
+      <audio id="ambience-boat" data-start="17.457" data-duration="2.415" data-track-index="101" src="assets/video/giethoorn.mp4" data-volume="0.05"></audio>
+      <audio id="ambience-beach" data-start="47.598" data-duration="4" data-track-index="102" src="assets/video/beach-cafe.mp4" data-volume="0.05"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+
+      function addEntrances(sceneId, start) {
+        var nodes = document.querySelectorAll(sceneId + " .enter");
+        var variants = [
+          { y: 56, opacity: 0, scale: 0.97, duration: 0.58, ease: "expo.out" },
+          { x: -64, opacity: 0, duration: 0.42, ease: "power3.out" },
+          { x: 68, opacity: 0, duration: 0.67, ease: "sine.out" },
+          { scale: 0.84, opacity: 0, duration: 0.36, ease: "back.out(1.35)" }
+        ];
+        nodes.forEach(function (node, index) {
+          var vars = Object.assign({}, variants[index % variants.length], { immediateRender: start === 0 });
+          tl.from(node, vars, start + 0.14 + index * 0.075);
+        });
+      }
+
+      function crossfade(oldScene, newScene, time, duration) {
+        tl.to(oldScene, { opacity: 0, duration: duration, ease: "power2.inOut" }, time);
+        tl.fromTo(newScene, { opacity: 0 }, { opacity: 1, duration: duration, ease: "power2.inOut", immediateRender: false }, time);
+      }
+
+      function push(oldScene, newScene, time, duration) {
+        tl.to(oldScene, { x: -1080, duration: duration, ease: "power3.inOut" }, time);
+        tl.fromTo(newScene, { x: 1080, opacity: 1 }, { x: 0, duration: duration, ease: "power3.inOut", immediateRender: false }, time);
+        tl.set(oldScene, { opacity: 0, x: 0 }, time + duration);
+      }
+
+      function showShot(selector, time, duration) {
+        tl.fromTo(selector, { opacity: 0, scale: 1.055 }, { opacity: 1, scale: 1, duration: duration, ease: "sine.out", immediateRender: false }, time);
+      }
+
+      function swapShot(oldSelector, newSelector, time, duration) {
+        tl.to(oldSelector, { opacity: 0, duration: duration, ease: "sine.inOut" }, time);
+        tl.fromTo(newSelector, { opacity: 0, scale: 1.045 }, { opacity: 1, scale: 1, duration: duration, ease: "sine.inOut", immediateRender: false }, time);
+      }
+
+      addEntrances("#scene-1", 0);
+      addEntrances("#scene-2", 6.078);
+      addEntrances("#scene-3", 13.382);
+      addEntrances("#scene-4", 21.47);
+      addEntrances("#scene-5", 28.823);
+      addEntrances("#scene-6", 33.921);
+      addEntrances("#scene-7", 43.848);
+      addEntrances("#scene-8", 59.227);
+      addEntrances("#scene-9", 68.676);
+      addEntrances("#scene-10", 77.683);
+
+      tl.to("#scene-1 .host", { y: -12, duration: 1.7, repeat: 1, yoyo: true, ease: "sine.inOut" }, 1.2);
+      tl.to("#scene-2 .host", { y: -10, duration: 1.8, repeat: 1, yoyo: true, ease: "sine.inOut" }, 8.0);
+      tl.to("#scene-5 .host", { y: -9, duration: 1.6, repeat: 1, yoyo: true, ease: "sine.inOut" }, 30.0);
+      tl.to("#scene-8 .host", { y: -10, duration: 1.7, repeat: 1, yoyo: true, ease: "sine.inOut" }, 60.6);
+      tl.to("#scene-9 .host", { y: -8, duration: 1.5, repeat: 1, yoyo: true, ease: "sine.inOut" }, 70.1);
+      tl.to("#scene-10 .host", { y: -10, duration: 1.7, repeat: 1, yoyo: true, ease: "sine.inOut" }, 79.0);
+
+      push("#scene-1", "#scene-2", 5.728, 0.35);
+      crossfade("#scene-2", "#scene-3", 12.982, 0.4);
+      crossfade("#scene-3", "#scene-4", 21.12, 0.35);
+      push("#scene-4", "#scene-5", 28.473, 0.35);
+      push("#scene-5", "#scene-6", 33.621, 0.3);
+      crossfade("#scene-6", "#scene-7", 43.448, 0.4);
+      push("#scene-7", "#scene-8", 58.827, 0.4);
+      crossfade("#scene-8", "#scene-9", 68.276, 0.4);
+      crossfade("#scene-9", "#scene-10", 77.183, 0.5);
+
+      showShot("#s3-1", 13.382, 0.35);
+      swapShot("#s3-1", "#s3-2", 15.032, 0.3);
+      swapShot("#s3-2", "#s3-3", 17.307, 0.3);
+      swapShot("#s3-3", "#s3-4", 19.722, 0.3);
+      showShot("#s4-1", 21.47, 0.4);
+      swapShot("#s4-1", "#s4-2", 23.67, 0.4);
+      swapShot("#s4-2", "#s4-3", 26.47, 0.4);
+      showShot("#s6-1", 33.921, 0.28);
+      swapShot("#s6-1", "#s6-2", 36.221, 0.25);
+      swapShot("#s6-2", "#s6-3", 38.671, 0.25);
+      swapShot("#s6-3", "#s6-4", 41.171, 0.25);
+      showShot("#s7-1", 43.848, 0.5);
+      swapShot("#s7-1", "#s7-2", 45.048, 0.45);
+      swapShot("#s7-2", "#s7-3", 47.448, 0.55);
+      swapShot("#s7-3", "#s7-4", 51.398, 0.55);
+      swapShot("#s7-4", "#s7-5", 54.998, 0.65);
+
+      tl.fromTo("#food-pork", { opacity: 0, x: 70, rotation: 3 }, { opacity: 1, x: 0, rotation: 0, duration: 0.45, ease: "back.out(1.25)", immediateRender: false }, 59.55);
+      tl.to("#food-pork", { opacity: 0, duration: 0.28, ease: "power2.in" }, 62.45);
+      tl.fromTo("#food-herring", { opacity: 0, x: 60, scale: 0.94 }, { opacity: 1, x: 0, scale: 1, duration: 0.46, ease: "power3.out", immediateRender: false }, 62.45);
+      tl.to("#food-herring", { opacity: 0, duration: 0.28, ease: "power2.in" }, 65.0);
+      tl.fromTo("#food-chinese", { opacity: 0, x: 58, scale: 0.94 }, { opacity: 1, x: 0, scale: 1, duration: 0.5, ease: "sine.out", immediateRender: false }, 65.0);
+      tl.fromTo("#proof-hotel", { opacity: 0, x: -64 }, { opacity: 1, x: 0, duration: 0.48, ease: "power3.out", immediateRender: false }, 68.9);
+      tl.to("#proof-hotel", { opacity: 0, duration: 0.28, ease: "power2.in" }, 73.25);
+      tl.fromTo("#proof-bus", { opacity: 0, x: -64 }, { opacity: 1, x: 0, duration: 0.48, ease: "expo.out", immediateRender: false }, 73.25);
+      tl.fromTo("#scene-10 .heart", { scale: 0.45, opacity: 0, rotation: 20 }, { scale: 1, opacity: 1, rotation: 45, duration: 0.6, ease: "back.out(1.6)", immediateRender: false }, 78.6);
+      tl.to("#scene-10 .heart", { scale: 1.12, duration: 0.6, repeat: 3, yoyo: true, ease: "sine.inOut" }, 79.4);
+
+      var captions = [
+        ["#cap-0", 0.1, 6.078], ["#cap-1", 6.078, 13.382], ["#cap-2", 13.382, 18.21],
+        ["#cap-3", 18.21, 21.47], ["#cap-4", 21.47, 28.823], ["#cap-5", 28.823, 33.921],
+        ["#cap-6", 33.921, 43.848], ["#cap-7", 43.848, 50.477], ["#cap-8", 50.477, 59.227],
+        ["#cap-9", 59.227, 62.99], ["#cap-10", 62.99, 68.676], ["#cap-11", 68.676, 70.955],
+        ["#cap-12", 70.955, 75.171], ["#cap-13", 75.171, 77.683], ["#cap-14", 77.683, 81.838]
+      ];
+      captions.forEach(function (group, index) {
+        var start = group[1];
+        var end = index < captions.length - 1 ? Math.min(group[2], captions[index + 1][1]) : group[2];
+        tl.fromTo(group[0], { opacity: 0, y: 24, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.24, ease: "power3.out", immediateRender: start === 0.1 }, start);
+        tl.to(group[0], { opacity: 0, scale: 0.96, duration: 0.12, ease: "power2.in" }, Math.max(start + 0.3, end - 0.12));
+        tl.set(group[0], { opacity: 0 }, end);
+      });
+
+      tl.to("#scene-10", { opacity: 0, duration: 0.8, ease: "power2.in" }, 85.2);
+      window.__timelines["europe-tour"] = tl;
+    </script>
+  </body>
+</html>

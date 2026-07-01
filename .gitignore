@@ -9,3 +9,4 @@ frames/
 .superpowers/
 *-server-*.log
 server-*.log
+hf-scaffold/
