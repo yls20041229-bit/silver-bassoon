@@ -45,10 +45,20 @@ class TimelineTests(unittest.TestCase):
         self.assertEqual(1080, self.manifest["output"]["width"])
         self.assertEqual(1920, self.manifest["output"]["height"])
         self.assertEqual(30, self.manifest["output"]["fps"])
-        self.assertEqual(86, sum(scene["duration"] for scene in scenes))
+        self.assertAlmostEqual(86, sum(scene["duration"] for scene in scenes), places=3)
         copy = "".join(scene["narration"] for scene in scenes)
         for required in ("德国", "荷兰", "比利时", "卢森堡", "9月27", "20人", "入内参观", "38800元"):
             self.assertIn(required, copy)
+
+    def test_scene_boundaries_follow_narration(self):
+        expected_starts = [0, 6.078, 13.382, 21.470, 28.823, 33.921, 43.848, 59.227, 68.676, 77.683]
+        actual_starts = [scene["start"] for scene in self.manifest["scenes"]]
+        for actual, expected in zip(actual_starts, expected_starts):
+            self.assertAlmostEqual(expected, actual, places=3)
+        for current, following in zip(self.manifest["scenes"], self.manifest["scenes"][1:]):
+            self.assertAlmostEqual(following["start"], current["start"] + current["duration"], places=3)
+        final_scene = self.manifest["scenes"][-1]
+        self.assertAlmostEqual(86, final_scene["start"] + final_scene["duration"], places=3)
 
     def test_video_assets(self):
         video_dir = PROJECT / "assets" / "video"
@@ -94,6 +104,32 @@ class TimelineTests(unittest.TestCase):
                 self.assertGreaterEqual(image.width, 1024)
                 self.assertGreaterEqual(image.height, 1536)
                 self.assertGreater(image.height, image.width)
+
+    def test_narration_and_transcript(self):
+        audio_dir = PROJECT / "assets" / "audio"
+        narration = audio_dir / "narration.wav"
+        transcript = audio_dir / "transcript.json"
+        self.assertTrue(narration.exists(), "narration.wav must exist")
+        probe = subprocess.run(
+            [
+                "ffprobe", "-v", "error", "-show_entries", "format=duration",
+                "-of", "default=noprint_wrappers=1:nokey=1", str(narration),
+            ],
+            check=True,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        duration = float(probe.stdout.strip())
+        self.assertGreaterEqual(duration, 80)
+        self.assertLessEqual(duration, 90)
+        self.assertTrue(transcript.exists(), "transcript.json must exist")
+        words = json.loads(transcript.read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(words), 15)
+        self.assertIn("计划", words[0]["text"])
+        self.assertIn("小红心", words[-1]["text"])
+        self.assertTrue(all(word["end"] > word["start"] for word in words))
+        self.assertLessEqual(words[-1]["end"], duration + 0.2)
 
 
 if __name__ == "__main__":
