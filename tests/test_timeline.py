@@ -1,9 +1,25 @@
 import json
+import subprocess
 import unittest
 from pathlib import Path
 
 
 PROJECT = Path(__file__).resolve().parents[1]
+VIDEO_ASSETS = (
+    "van-gogh-1.mp4",
+    "van-gogh-2.mp4",
+    "steen-castle.mp4",
+    "neuschwanstein.mp4",
+    "hotel-lobby.mp4",
+    "tour-bus.mp4",
+    "beach-cafe.mp4",
+    "pork-knuckle.mp4",
+    "nuremberg.mp4",
+    "wurzburg.mp4",
+    "rothenburg.mp4",
+    "giethoorn.mp4",
+    "airplane.mp4",
+)
 
 
 class TimelineTests(unittest.TestCase):
@@ -23,6 +39,28 @@ class TimelineTests(unittest.TestCase):
         copy = "".join(scene["narration"] for scene in scenes)
         for required in ("德国", "荷兰", "比利时", "卢森堡", "9月27", "20人", "入内参观", "38800元"):
             self.assertIn(required, copy)
+
+    def test_video_assets(self):
+        video_dir = PROJECT / "assets" / "video"
+        for filename in VIDEO_ASSETS:
+            path = video_dir / filename
+            self.assertTrue(path.exists(), f"missing normalized asset: {filename}")
+            probe = subprocess.run(
+                [
+                    "ffprobe", "-v", "error", "-select_streams", "v:0",
+                    "-show_entries", "stream=codec_name,width,height,r_frame_rate",
+                    "-of", "json", str(path),
+                ],
+                check=True,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+            )
+            stream = json.loads(probe.stdout)["streams"][0]
+            self.assertEqual("h264", stream["codec_name"])
+            self.assertEqual(1080, stream["width"])
+            self.assertEqual(1920, stream["height"])
+            self.assertEqual("30/1", stream["r_frame_rate"])
 
 
 if __name__ == "__main__":

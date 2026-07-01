@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.hyperframes/
+node_modules/
+output/*.mp4
+output/*.jpg
