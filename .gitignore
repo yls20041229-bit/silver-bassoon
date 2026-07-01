@@ -4,6 +4,7 @@ __pycache__/
 node_modules/
 output/*.mp4
 output/*.jpg
+output/qa*/
 tmp/
 frames/
 .superpowers/
