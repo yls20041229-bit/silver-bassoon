@@ -40,6 +40,30 @@ class CompositionTests(unittest.TestCase):
         self.assertIsNotNone(scene_two)
         self.assertIn('class="hero-copy right enter"', scene_two.group(0))
 
+    def test_scenic_sequence_avoids_repeated_shots(self):
+        scene_three = re.search(r'<section id="scene-3".*?</section>', self.html, re.DOTALL).group(0)
+        scene_four = re.search(r'<section id="scene-4".*?</section>', self.html, re.DOTALL).group(0)
+        self.assertNotIn("v-s3-castle-repeat", scene_three)
+        self.assertNotIn("v-s4-boat-repeat", scene_four)
+        self.assertIn("heidelberg-autumn-wide.jpg", scene_three)
+        self.assertIn("tour-bus.mp4", scene_four)
+        self.assertNotIn("giethoorn.mp4", scene_four[:scene_four.index('id="s4-3"')])
+
+    def test_audio_uses_music_without_source_ambience(self):
+        self.assertIn('id="bgm"', self.html)
+        self.assertIn('assets/audio/background-music.mp3', self.html)
+        self.assertNotIn('id="ambience-', self.html)
+
+    def test_media_cards_stay_below_host_faces(self):
+        self.assertRegex(self.html, r'\.food-card\s*\{[^}]*left:\s*62px;[^}]*top:\s*900px;')
+        self.assertRegex(self.html, r'\.proof-card\s*\{[^}]*right:\s*64px;[^}]*top:\s*1000px;')
+
+    def test_captions_share_fixed_left_alignment(self):
+        caption_rule = re.search(r'\.caption\s*\{(.*?)\}', self.html, re.DOTALL).group(1)
+        self.assertIn("height: 138px", caption_rule)
+        self.assertIn("justify-content: flex-start", caption_rule)
+        self.assertIn("text-align: left", caption_rule)
+
 
 if __name__ == "__main__":
     unittest.main()

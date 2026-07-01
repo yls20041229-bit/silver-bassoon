@@ -47,10 +47,10 @@
       .feature-panel strong { display: block; color: #f3c75f; font-size: 96px; line-height: 1; font-weight: 900; letter-spacing: -.04em; }
       .feature-panel span { display: block; margin-top: 12px; font-size: 29px; font-weight: 700; letter-spacing: .08em; }
       .food-card, .proof-card { position: absolute; z-index: 7; width: 390px; height: 500px; overflow: hidden; border: 5px solid #f3c75f; border-radius: 28px; background: #15120f; box-shadow: 0 24px 70px rgba(0,0,0,.5); opacity: 0; }
-      .food-card { right: 62px; top: 330px; }
+      .food-card { left: 62px; right: auto; top: 900px; height: 420px; }
       .food-card img, .food-card video, .proof-card video { width: 100%; height: 100%; object-fit: cover; }
       .food-label { position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 12px 16px; border-radius: 14px; background: rgba(21,18,15,.84); text-align: center; font-size: 30px; font-weight: 900; }
-      .proof-card { left: 64px; top: 344px; width: 430px; height: 560px; }
+      .proof-card { left: auto; right: 64px; top: 1000px; width: 430px; height: 420px; }
       .standards { position: absolute; z-index: 7; right: 58px; top: 310px; width: 510px; display: grid; gap: 16px; }
       .standard { padding: 20px 24px; border-radius: 20px; background: rgba(21,18,15,.84); border: 2px solid rgba(243,199,95,.52); font-size: 36px; font-weight: 900; }
       .price { position: absolute; z-index: 7; right: 58px; top: 760px; color: #f3c75f; font: 900 108px/1 Arial Black, Arial, sans-serif; text-shadow: 0 10px 28px rgba(0,0,0,.62); font-variant-numeric: tabular-nums; }
@@ -59,7 +59,7 @@
       .heart::before, .heart::after { content: ""; position: absolute; width: 140px; height: 140px; border-radius: 50%; background: #ff3e46; }
       .heart::before { left: -70px; top: 0; }
       .heart::after { left: 0; top: -70px; }
-      .caption { position: absolute; z-index: 30; left: 62px; right: 62px; bottom: 292px; min-height: 128px; padding: 24px 30px; display: flex; align-items: center; justify-content: center; border-radius: 28px; background: rgba(21,18,15,.82); border: 2px solid rgba(243,199,95,.26); box-shadow: 0 14px 44px rgba(0,0,0,.42); color: #fff5de; text-align: center; font-size: 48px; line-height: 1.35; font-weight: 800; letter-spacing: -.02em; opacity: 0; }
+      .caption { position: absolute; z-index: 30; left: 62px; right: 62px; bottom: 292px; height: 138px; padding: 22px 34px; display: flex; align-items: center; justify-content: flex-start; border-radius: 28px; background: rgba(21,18,15,.82); border: 2px solid rgba(243,199,95,.26); box-shadow: 0 14px 44px rgba(0,0,0,.42); color: #fff5de; text-align: left; font-size: 48px; line-height: 1.28; font-weight: 800; letter-spacing: -.02em; opacity: 0; }
       .caption b { color: #f3c75f; font-weight: 900; }
       .caption .impact { display: inline-block; color: #f3c75f; font-size: 1.16em; font-weight: 900; }
       .tiny-note { position: absolute; z-index: 8; left: 66px; bottom: 455px; padding: 12px 18px; color: #fff5de; border-radius: 14px; background: rgba(169,21,24,.82); font-size: 28px; font-weight: 900; }
@@ -90,14 +90,14 @@
         <div id="s3-1" class="shot"><video id="v-s3-air" data-start="13.382" data-duration="1.8" data-track-index="1" src="assets/video/airplane.mp4" muted playsinline></video></div>
         <div id="s3-2" class="shot"><video id="v-s3-castle" data-start="15.182" data-duration="2.275" data-track-index="2" src="assets/video/neuschwanstein.mp4" muted playsinline></video></div>
         <div id="s3-3" class="shot"><video id="v-s3-boat" data-start="17.457" data-duration="2.415" data-track-index="3" src="assets/video/giethoorn.mp4" muted playsinline></video></div>
-        <div id="s3-4" class="shot"><video id="v-s3-castle-repeat" data-start="19.872" data-duration="1.598" data-media-start="0.4" data-track-index="4" src="assets/video/neuschwanstein.mp4" muted playsinline></video></div>
+        <div id="s3-4" class="shot"><img src="assets/inserts/heidelberg-autumn-wide.jpg" alt="海德堡秋日街道" /></div>
         <div class="scene-top enter"><span class="location">9月27日出发</span><div class="scene-stat"><span class="gold">北京直飞</span><br>全国可配联运</div></div>
       </section>
 
       <section id="scene-4" class="scene scenic" style="opacity:0">
-        <div id="s4-1" class="shot"><video id="v-s4-boat" data-start="21.47" data-duration="2.4" data-track-index="5" src="assets/video/giethoorn.mp4" muted playsinline></video></div>
-        <div id="s4-2" class="shot"><img src="assets/inserts/kinderdijk-windmills.jpg" alt="小孩堤防风车群" /></div>
-        <div id="s4-3" class="shot"><video id="v-s4-boat-repeat" data-start="26.67" data-duration="2.153" data-media-start="0.2" data-track-index="6" src="assets/video/giethoorn.mp4" muted playsinline></video></div>
+        <div id="s4-1" class="shot"><img src="assets/inserts/kinderdijk-windmills.jpg" alt="小孩堤防风车群" /></div>
+        <div id="s4-2" class="shot"><video id="v-s4-bus" data-start="23.87" data-duration="2.8" data-track-index="5" src="assets/video/tour-bus.mp4" muted playsinline></video></div>
+        <div id="s4-3" class="shot"><video id="v-s4-boat-return" data-start="26.67" data-duration="2.153" data-media-start="0.2" data-track-index="6" src="assets/video/giethoorn.mp4" muted playsinline></video></div>
         <div class="scene-top enter"><span class="location">精致纯玩小团</span><div class="scene-stat"><span class="huge">20</span> 人<br>节奏更舒适</div></div>
       </section>
 
@@ -176,8 +176,7 @@
       <div id="cap-14" class="caption">点个<b>小红心</b>，跟好朋友一块出行吧！</div>
 
       <audio id="narration" data-start="0" data-duration="81.888" data-track-index="100" src="assets/audio/narration.wav" data-volume="1"></audio>
-      <audio id="ambience-boat" data-start="17.457" data-duration="2.415" data-track-index="101" src="assets/video/giethoorn.mp4" data-volume="0.05"></audio>
-      <audio id="ambience-beach" data-start="47.598" data-duration="4" data-track-index="102" src="assets/video/beach-cafe.mp4" data-volume="0.05"></audio>
+      <audio id="bgm" data-start="0" data-duration="86" data-track-index="101" src="assets/audio/background-music.mp3" data-volume="1"></audio>
     </div>
 
     <script>
