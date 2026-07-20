@@ -1,0 +1,6 @@
+{
+  "base_script": "voiceover-script.json",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "speed_override": 1.25,
+  "preserve_pause_after_ms": true
+}

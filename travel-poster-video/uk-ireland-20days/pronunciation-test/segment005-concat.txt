@@ -1,0 +1,2 @@
+file 'C:/Users/49167/Documents/视频号剪辑/travel-poster-video/uk-ireland-20days/pronunciation-test/prefix.wav'
+file 'C:/Users/49167/Documents/视频号剪辑/travel-poster-video/uk-ireland-20days/pronunciation-test/tail-tight.wav'

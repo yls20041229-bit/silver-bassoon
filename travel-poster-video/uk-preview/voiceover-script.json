@@ -1,0 +1,19 @@
+[
+  {"id":1,"section":"hook","tone":"shocking_and_confident","speed":1.0,"pauseAfterMs":300,"text":"今天这条线路，可能会颠覆您对英国旅行的想象。"},
+  {"id":2,"section":"hook","tone":"confident","speed":1.0,"pauseAfterMs":500,"text":"因为它不是一次传统意义上起早贪黑、走马观花的赶路，而是一场真正把时间还给体验的沉浸式英伦慢对话。"},
+  {"id":3,"section":"concept","tone":"elegant_and_romantic","speed":0.95,"pauseAfterMs":400,"text":"我们打造了12天，只做一件事：让您左手握着顶级学府的百年书香，右手牵着世遗湖区的宁静诗意。"},
+  {"id":4,"section":"contrast_1","tone":"immersive","speed":1.0,"pauseAfterMs":300,"text":"想象一下，清晨您还在世界遗产温德米尔湖区的英式传统庄园里伴着晨雾醒来；"},
+  {"id":5,"section":"contrast_2","tone":"immersive","speed":1.0,"pauseAfterMs":500,"text":"几天后，您就已经站在哈利波特对角巷原型的约克肉铺街上，脚下踩着沉淀了英格兰两千年悠久历史的古朴石板。"},
+  {"id":6,"section":"highlights_intro","tone":"powerful_and_energetic","speed":1.05,"pauseAfterMs":200,"text":"这还不够！我们还要带您深入大不列颠的灵魂。"},
+  {"id":7,"section":"highlight_1","tone":"resolute","speed":1.0,"pauseAfterMs":300,"text":"去温莎城堡和爱丁堡城堡，入内亲眼见证皇室的荣耀与王权象征；"},
+  {"id":8,"section":"highlight_2","tone":"romantic","speed":1.0,"pauseAfterMs":300,"text":"去傲慢与偏见的现实原型达西庄园，来一场英式贵族的巴洛克浪漫邂逅；"},
+  {"id":9,"section":"highlight_3","tone":"elegant","speed":1.0,"pauseAfterMs":300,"text":"还要去剑桥康河撑篙寻找徐志摩的金柳、去牛津大学基督学院漫步；"},
+  {"id":10,"section":"highlight_4","tone":"grand","speed":1.05,"pauseAfterMs":600,"text":"甚至带您站上多佛白崖的崖顶，俯瞰波澜壮阔的英吉利海峡！"},
+  {"id":11,"section":"pain_point_solve","tone":"fast_and_sincere","speed":1.1,"pauseAfterMs":200,"text":"很多旅行团吃住糟心？这趟行程一价全含，全程无任何自费套路，连司导服务费都包了！"},
+  {"id":12,"section":"hotel_info","tone":"fast_and_sincere","speed":1.1,"pauseAfterMs":200,"text":"住得极其讲究：连续3晚伦敦市区国际品牌连锁，2晚爱丁堡连住免去频繁搬行李的烦恼，更奢华升级1晚湖区精品庄园四星酒店！"},
+  {"id":13,"section":"food_info","tone":"fast_and_sincere","speed":1.1,"pauseAfterMs":500,"text":"吃得同样走心：中式团餐升级为7菜1汤，还特别安排了泰晤士河星级游船午餐，以及湖区酒店精致晚餐三道式！"},
+  {"id":14,"section":"service_standard_1","tone":"confident_and_reassuring","speed":1.05,"pauseAfterMs":200,"text":"更绝的是，我们20人VIP封顶小团，直接用48座以上大巴车，空座率超过50%！"},
+  {"id":15,"section":"service_standard_2","tone":"confident_and_reassuring","speed":1.05,"pauseAfterMs":600,"text":"承诺每日9点出发，拒绝起早贪黑！大英博物馆和苏格兰国立博物馆，全部安排专家明星团队和官导为您闭眼中文精讲。"},
+  {"id":16,"section":"cta_1","tone":"passionate","speed":1.05,"pauseAfterMs":200,"text":"9月26日国庆黄金团期出发，国航直飞可配全国联运。"},
+  {"id":17,"section":"cta_2","tone":"passionate","speed":1.05,"pauseAfterMs":0,"text":"这份12天的史诗级慢调英伦行程，真的值得您拥有！想要详细行程的老铁，在评论区扣英国，我发给您！"}
+]

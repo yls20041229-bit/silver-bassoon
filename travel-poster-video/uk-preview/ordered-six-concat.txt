@@ -1,0 +1,6 @@
+file 'ordered-six-segments/001.mp4'
+file 'ordered-six-segments/002.mp4'
+file 'ordered-six-segments/003.mp4'
+file 'ordered-six-segments/004.mp4'
+file 'ordered-six-segments/005.mp4'
+file 'ordered-six-segments/006.mp4'

@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: travel-poster-video
+Version: 0.1.0
+Summary: 从中文旅行行程与本地视频素材生成镂空海报短视频
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: openai>=1.40
+Requires-Dist: Pillow>=10.3
+Requires-Dist: pydantic>=2.7
+Requires-Dist: python-docx>=1.1
+Requires-Dist: python-dotenv>=1.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2; extra == "dev"
+
+# 旅行镂空海报视频生成器
+
+MVP 开发中。安装和使用说明将在命令行入口完成后补充。
+

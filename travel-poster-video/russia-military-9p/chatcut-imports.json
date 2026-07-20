@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "mode": "session-imported",
+  "agentNext": "Registered assetIds can be edited immediately. For most editing tasks, wait only for target=transcription before transcript/caption/script-aware work. For source-frame inspection, use each import's sourcePath locally when readable. Wait for target=upload only before byte-dependent work that requires ChatCut/cloud bytes, such as export/render, pull_asset, or remote view_asset_frames when no local sourcePath is available.",
+  "count": 7,
+  "imports": [
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4",
+        "size": 8988496,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4",
+        "uploadPath": "D:\\google浏览器下载\\感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4",
+        "durationInSeconds": 26.1,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -10.1
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 26.050998,
+          "originalFilename": "感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4",
+          "videoStreamDurationInSeconds": 26.1
+        }
+      },
+      "result": {
+        "assetId": "4ca8ede8-a87b-462f-ad70-980b44d45d68",
+        "assetType": "video",
+        "filename": "感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/4ca8ede8-a87b-462f-ad70-980b44d45d68/感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/4ca8ede8-a87b-462f-ad70-980b44d45d68/%E6%84%9F%E5%8F%97%E5%90%8E%E5%9D%90%E5%8A%9B%E4%BA%AB%E5%8F%97%E5%90%8E%E5%9D%90%E5%8A%9B%E7%A1%AC%E6%A0%B8_%E4%BF%84%E7%BD%97%E6%96%AF_%E4%BF%84%E7%BD%97%E6%96%AF%E5%86%9B%E4%BA%8B%E4%BD%93%E9%AA%8C_%E6%97%85%E8%A1%8C%E6%90%AD%E5%AD%90_%E6%8A%96%E9%9F%B3%E7%9C%8B%E4%B8%96%E7%95%8C.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/4ca8ede8-a87b-462f-ad70-980b44d45d68/感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/4ca8ede8-a87b-462f-ad70-980b44d45d68/%E6%84%9F%E5%8F%97%E5%90%8E%E5%9D%90%E5%8A%9B%E4%BA%AB%E5%8F%97%E5%90%8E%E5%9D%90%E5%8A%9B%E7%A1%AC%E6%A0%B8_%E4%BF%84%E7%BD%97%E6%96%AF_%E4%BF%84%E7%BD%97%E6%96%AF%E5%86%9B%E4%BA%8B%E4%BD%93%E9%AA%8C_%E6%97%85%E8%A1%8C%E6%90%AD%E5%AD%90_%E6%8A%96%E9%9F%B3%E7%9C%8B%E4%B8%96%E7%95%8C.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\感受后坐力享受后坐力硬核_俄罗斯_俄罗斯军事体验_旅行搭子_抖音看世界.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿.mp4",
+        "size": 62476674,
+        "sourceType": "video",
+        "transcodeReason": "video codec hevc is not browser-aligned",
+        "transcoded": true,
+        "uploadFilename": "在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿.mp4",
+        "uploadPath": "C:\\Users\\49167\\AppData\\Local\\Temp\\chatcut-在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿-transcode-15380-2.mp4",
+        "durationInSeconds": 138.647007,
+        "height": 720,
+        "width": 1280,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -17.9
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 138.622993,
+          "originalFilename": "在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿.mp4",
+          "videoStreamDurationInSeconds": 138.466667
+        }
+      },
+      "result": {
+        "assetId": "36156227-771e-497d-964c-1cb5fdd0fd10",
+        "assetType": "video",
+        "filename": "在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/36156227-771e-497d-964c-1cb5fdd0fd10/在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/36156227-771e-497d-964c-1cb5fdd0fd10/%E5%9C%A8%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%A0%E7%94%9A%E8%87%B3%E5%8F%AF%E4%BB%A5%E5%BC%80%E4%B8%8AT-80%E5%9B%BD%E5%A4%96%E5%90%88%E6%B3%95%E6%8B%8D%E6%91%84%E5%9B%BD%E5%86%85%E8%AF%B7%E5%8B%BF%E6%A8%A1%E4%BB%BF.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/36156227-771e-497d-964c-1cb5fdd0fd10/在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/36156227-771e-497d-964c-1cb5fdd0fd10/%E5%9C%A8%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%A0%E7%94%9A%E8%87%B3%E5%8F%AF%E4%BB%A5%E5%BC%80%E4%B8%8AT-80%E5%9B%BD%E5%A4%96%E5%90%88%E6%B3%95%E6%8B%8D%E6%91%84%E5%9B%BD%E5%86%85%E8%AF%B7%E5%8B%BF%E6%A8%A1%E4%BB%BF.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\在俄罗斯你甚至可以开上T-80国外合法拍摄国内请勿模仿.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4",
+        "size": 14446269,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4",
+        "uploadPath": "D:\\google浏览器下载\\打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4",
+        "durationInSeconds": 50.037037,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -5.9
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 50.015782,
+          "originalFilename": "打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4",
+          "videoStreamDurationInSeconds": 50.037037
+        }
+      },
+      "result": {
+        "assetId": "20718eca-ebf8-44fd-92cb-7e382e8165fe",
+        "assetType": "video",
+        "filename": "打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/20718eca-ebf8-44fd-92cb-7e382e8165fe/打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/20718eca-ebf8-44fd-92cb-7e382e8165fe/%E6%89%93%E5%8D%A1%E8%8E%AB%E6%96%AF%E7%A7%91%E7%BA%A2%E5%9C%BA%E9%95%9C%E5%A4%B4%E8%BD%AC%E5%8A%A8%E4%BE%9D%E6%AC%A1%E4%B8%BA%E5%8D%97%E9%9D%A2%E5%9C%A3%E7%93%A6%E8%A5%BF%E9%87%8C%E5%A4%A7%E6%95%99%E5%A0%82%E4%B8%9C%E9%9D%A2%E5%8F%A4%E5%A7%86%E5%95%86%E5%9C%BA%E5%8C%97%E9%9D%A2%E5%9B%BD%E5%AE%B6%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86%E8%A5%BF%E9%9D%A2%E5%88%97%E5%AE%81%E5%A2%93%E5%8F%8A%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AB%E7%9A%84%20(1).mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/20718eca-ebf8-44fd-92cb-7e382e8165fe/打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/20718eca-ebf8-44fd-92cb-7e382e8165fe/%E6%89%93%E5%8D%A1%E8%8E%AB%E6%96%AF%E7%A7%91%E7%BA%A2%E5%9C%BA%E9%95%9C%E5%A4%B4%E8%BD%AC%E5%8A%A8%E4%BE%9D%E6%AC%A1%E4%B8%BA%E5%8D%97%E9%9D%A2%E5%9C%A3%E7%93%A6%E8%A5%BF%E9%87%8C%E5%A4%A7%E6%95%99%E5%A0%82%E4%B8%9C%E9%9D%A2%E5%8F%A4%E5%A7%86%E5%95%86%E5%9C%BA%E5%8C%97%E9%9D%A2%E5%9B%BD%E5%AE%B6%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86%E8%A5%BF%E9%9D%A2%E5%88%97%E5%AE%81%E5%A2%93%E5%8F%8A%E5%85%8B%E9%87%8C%E5%A7%86%E6%9E%97%E5%AE%AB%E7%9A%84%20(1).mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\打卡莫斯科红场镜头转动依次为南面圣瓦西里大教堂东面古姆商场北面国家历史博物馆西面列宁墓及克里姆林宫的 (1).mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4",
+        "size": 4511354,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4",
+        "uploadPath": "D:\\google浏览器下载\\俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4",
+        "durationInSeconds": 13.676576,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -12.1
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 13.676576,
+          "originalFilename": "俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4",
+          "videoStreamDurationInSeconds": 13.666667
+        }
+      },
+      "result": {
+        "assetId": "623a91ad-1e8f-4194-88fc-558a57ddcea6",
+        "assetType": "video",
+        "filename": "俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/623a91ad-1e8f-4194-88fc-558a57ddcea6/俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/623a91ad-1e8f-4194-88fc-558a57ddcea6/%E4%BF%84%E7%BD%97%E6%96%AF%E5%8F%B6%E5%8D%A1%E6%8D%B7%E7%90%B3%E5%A8%9C%E5%AE%AB%E6%98%AF%E4%B8%80%E5%BA%A7%E5%85%B7%E6%9C%89%E6%B7%B1%E5%8E%9A%E5%8E%86%E5%8F%B2%E5%BA%95%E8%95%B4%E5%92%8C%E8%89%BA%E6%9C%AF%E4%BB%B7%E5%80%BC%E7%9A%84%E5%AE%AB%E6%AE%BF%E4%BD%8D%E4%BA%8E%E5%9C%A3%E5%BD%BC%E5%BE%97%E5%A0%A1%E4%BB%A5%E5%8D%97%E7%BA%A630%E5%85%AC%E9%87%8C%E7%9A%84%E6%99%AE%E5%B8%8C%E9%87%91%E5%B8%82%E5%AE%AB%E6%AE%BF%E5%BB%BA%E7%AD%91.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/623a91ad-1e8f-4194-88fc-558a57ddcea6/俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/623a91ad-1e8f-4194-88fc-558a57ddcea6/%E4%BF%84%E7%BD%97%E6%96%AF%E5%8F%B6%E5%8D%A1%E6%8D%B7%E7%90%B3%E5%A8%9C%E5%AE%AB%E6%98%AF%E4%B8%80%E5%BA%A7%E5%85%B7%E6%9C%89%E6%B7%B1%E5%8E%9A%E5%8E%86%E5%8F%B2%E5%BA%95%E8%95%B4%E5%92%8C%E8%89%BA%E6%9C%AF%E4%BB%B7%E5%80%BC%E7%9A%84%E5%AE%AB%E6%AE%BF%E4%BD%8D%E4%BA%8E%E5%9C%A3%E5%BD%BC%E5%BE%97%E5%A0%A1%E4%BB%A5%E5%8D%97%E7%BA%A630%E5%85%AC%E9%87%8C%E7%9A%84%E6%99%AE%E5%B8%8C%E9%87%91%E5%B8%82%E5%AE%AB%E6%AE%BF%E5%BB%BA%E7%AD%91.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\俄罗斯叶卡捷琳娜宫是一座具有深厚历史底蕴和艺术价值的宫殿位于圣彼得堡以南约30公里的普希金市宫殿建筑.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格.mp4",
+        "size": 46302095,
+        "sourceType": "video",
+        "transcodeReason": "video codec hevc is not browser-aligned",
+        "transcoded": true,
+        "uploadFilename": "俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格.mp4",
+        "uploadPath": "C:\\Users\\49167\\AppData\\Local\\Temp\\chatcut-俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格-transcode-15380-5.mp4",
+        "durationInSeconds": 46.698132,
+        "height": 1920,
+        "width": 1080,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -6
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 46.693878,
+          "originalFilename": "俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格.mp4",
+          "videoStreamDurationInSeconds": 46.704812
+        }
+      },
+      "result": {
+        "assetId": "c3410b35-abf5-4122-b3cb-665349112950",
+        "assetType": "video",
+        "filename": "俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/c3410b35-abf5-4122-b3cb-665349112950/俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/c3410b35-abf5-4122-b3cb-665349112950/%E4%BF%84%E7%BD%97%E6%96%AF%E6%AD%A6%E8%A3%85%E5%8A%9B%E9%87%8F%E4%B8%BB%E6%95%99%E5%A0%82%E5%8F%88%E5%8F%AB%E5%9F%BA%E7%9D%A3%E5%A4%8D%E6%B4%BB%E5%A4%A7%E6%95%99%E5%A0%82%E5%BB%BA%E4%BA%8E2020%E5%B9%B45%E6%9C%889%E6%97%A5%E7%BA%AA%E5%BF%B5%E5%8D%AB%E5%9B%BD%E6%88%98%E4%BA%8975%E5%91%A8%E5%B9%B4%E4%BF%84%E7%BD%97%E6%96%AF%E6%95%99%E5%A0%82%E5%BB%BA%E7%AD%91%E9%A3%8E%E6%A0%BC.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/c3410b35-abf5-4122-b3cb-665349112950/俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/c3410b35-abf5-4122-b3cb-665349112950/%E4%BF%84%E7%BD%97%E6%96%AF%E6%AD%A6%E8%A3%85%E5%8A%9B%E9%87%8F%E4%B8%BB%E6%95%99%E5%A0%82%E5%8F%88%E5%8F%AB%E5%9F%BA%E7%9D%A3%E5%A4%8D%E6%B4%BB%E5%A4%A7%E6%95%99%E5%A0%82%E5%BB%BA%E4%BA%8E2020%E5%B9%B45%E6%9C%889%E6%97%A5%E7%BA%AA%E5%BF%B5%E5%8D%AB%E5%9B%BD%E6%88%98%E4%BA%8975%E5%91%A8%E5%B9%B4%E4%BF%84%E7%BD%97%E6%96%AF%E6%95%99%E5%A0%82%E5%BB%BA%E7%AD%91%E9%A3%8E%E6%A0%BC.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\俄罗斯武装力量主教堂又叫基督复活大教堂建于2020年5月9日纪念卫国战争75周年俄罗斯教堂建筑风格.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4",
+        "size": 7597600,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4",
+        "uploadPath": "D:\\google浏览器下载\\总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4",
+        "durationInSeconds": 26.833333,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -9.3
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 26.819002,
+          "originalFilename": "总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4",
+          "videoStreamDurationInSeconds": 26.833333
+        }
+      },
+      "result": {
+        "assetId": "0255f553-adf0-4b20-8ec9-d3e869bcb305",
+        "assetType": "video",
+        "filename": "总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/0255f553-adf0-4b20-8ec9-d3e869bcb305/总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/0255f553-adf0-4b20-8ec9-d3e869bcb305/%E6%80%BB%E8%A6%81%E6%9D%A5%E4%B8%80%E8%B6%9F%E5%9C%A3%E5%BD%BC%E5%BE%97%E5%A0%A1%E5%90%A7%E8%BF%99%E5%BA%A7%E8%A2%AB%E7%A7%B0%E4%B8%BA%E5%8C%97%E6%96%B9%E5%A8%81%E5%B0%BC%E6%96%AF%E7%9A%84%E5%9F%8E%E5%B8%82%E5%9B%A0%E6%B6%85%E7%93%A6%E6%B2%B3%E8%80%8C%E7%81%B5%E5%8A%A8%E7%94%9F%E8%BE%89%E6%B3%A2%E5%85%89%E7%B2%BC%E7%B2%BC%E7%9A%84%E6%B2%B3%E9%9D%A2%E5%80%92%E6%98%A0%E7%9D%80%E5%B7%B4%E6%B4%9B%E5%85%8B%E5%BB%BA%E7%AD%91%E7%9A%84%E7%A9%B9%E9%A1%B6.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/0255f553-adf0-4b20-8ec9-d3e869bcb305/总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/0255f553-adf0-4b20-8ec9-d3e869bcb305/%E6%80%BB%E8%A6%81%E6%9D%A5%E4%B8%80%E8%B6%9F%E5%9C%A3%E5%BD%BC%E5%BE%97%E5%A0%A1%E5%90%A7%E8%BF%99%E5%BA%A7%E8%A2%AB%E7%A7%B0%E4%B8%BA%E5%8C%97%E6%96%B9%E5%A8%81%E5%B0%BC%E6%96%AF%E7%9A%84%E5%9F%8E%E5%B8%82%E5%9B%A0%E6%B6%85%E7%93%A6%E6%B2%B3%E8%80%8C%E7%81%B5%E5%8A%A8%E7%94%9F%E8%BE%89%E6%B3%A2%E5%85%89%E7%B2%BC%E7%B2%BC%E7%9A%84%E6%B2%B3%E9%9D%A2%E5%80%92%E6%98%A0%E7%9D%80%E5%B7%B4%E6%B4%9B%E5%85%8B%E5%BB%BA%E7%AD%91%E7%9A%84%E7%A9%B9%E9%A1%B6.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\总要来一趟圣彼得堡吧这座被称为北方威尼斯的城市因涅瓦河而灵动生辉波光粼粼的河面倒映着巴洛克建筑的穹顶.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4",
+        "size": 8217450,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4",
+        "uploadPath": "D:\\google浏览器下载\\一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4",
+        "durationInSeconds": 44.895011,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -44.3
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 44.895011,
+          "originalFilename": "一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4",
+          "videoStreamDurationInSeconds": 44.833333
+        }
+      },
+      "result": {
+        "assetId": "979de83f-0914-4f7f-8501-5bb1394b2a14",
+        "assetType": "video",
+        "filename": "一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/979de83f-0914-4f7f-8501-5bb1394b2a14/一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/979de83f-0914-4f7f-8501-5bb1394b2a14/%E4%B8%80%E7%A7%8D%E5%BE%88%E6%96%B0%E7%9A%84%E4%BD%8F%E9%85%92%E5%BA%97%E6%96%B9%E5%BC%8F_%E8%8E%AB%E6%96%AF%E7%A7%91%E5%85%A5%E4%BD%8F%E7%9A%84%E9%85%92%E5%BA%97%E4%B8%8D%E9%94%99%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BB%BA%E7%9A%84%E4%BA%94%E6%98%9F%E9%85%92%E5%BA%97.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/979de83f-0914-4f7f-8501-5bb1394b2a14/一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/1191637f-dbdd-421e-aaa6-614bfc3c0ab6/assets/video/979de83f-0914-4f7f-8501-5bb1394b2a14/%E4%B8%80%E7%A7%8D%E5%BE%88%E6%96%B0%E7%9A%84%E4%BD%8F%E9%85%92%E5%BA%97%E6%96%B9%E5%BC%8F_%E8%8E%AB%E6%96%AF%E7%A7%91%E5%85%A5%E4%BD%8F%E7%9A%84%E9%85%92%E5%BA%97%E4%B8%8D%E9%94%99%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BB%BA%E7%9A%84%E4%BA%94%E6%98%9F%E9%85%92%E5%BA%97.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\一种很新的住酒店方式_莫斯科入住的酒店不错中国人建的五星酒店.mp4"
+    }
+  ]
+}

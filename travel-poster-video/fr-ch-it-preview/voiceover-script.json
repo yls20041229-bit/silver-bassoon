@@ -1,0 +1,18 @@
+[
+  {"id": 1, "section": "hook_1", "tone": "shocking_and_confident", "speed": 1.05, "pauseAfterMs": 200, "text": "很多去过欧洲的人都会劝你别去，说拉车拉到怀疑人生、双腿悬空肿成大象腿？"},
+  {"id": 2, "section": "hook_2", "tone": "confident", "speed": 1.0, "pauseAfterMs": 500, "text": "今天这条太原起止的法瑞意12日，将彻底打破你对传统欧洲游的噩梦想象！"},
+  {"id": 3, "section": "concept", "tone": "elegant_and_romantic", "speed": 0.95, "pauseAfterMs": 400, "text": "我们把长途旅行的痛苦，变成了头等舱级别的享受。12天时间，让你左手挽着法兰西与文艺复兴的顶级艺术浪漫，右手直接躺平在阿尔卑斯雪山与瑞士湖光的宁静诗意里。"},
+  {"id": 4, "section": "contrast_1", "tone": "immersive", "speed": 1.0, "pauseAfterMs": 300, "text": "想象一下，清晨你刚在瑞士中央区的湖景木屋酒店推开窗，迎面就是阿尔卑斯纯白圣洁的雪山倒影；"},
+  {"id": 5, "section": "contrast_2", "tone": "immersive", "speed": 1.0, "pauseAfterMs": 500, "text": "几天后，你已经坐着纤细别致的贡多拉游船穿梭在浪漫威尼斯的水巷中，或者跟随奥黛丽·赫本的脚步，在古罗马斗兽场和许愿池旁过一个纯正的阳光假日。"},
+  {"id": 6, "section": "highlights_intro", "tone": "powerful_and_energetic", "speed": 1.05, "pauseAfterMs": 200, "text": "普通团只带你看外观，我们带你深入大牌景点的灵魂！"},
+  {"id": 7, "section": "highlight_1", "tone": "resolute", "speed": 1.0, "pauseAfterMs": 300, "text": "卢浮宫、凡尔赛宫双宫全部安排VIP通道加人工精讲，绝不让你把时间浪费在排队上；"},
+  {"id": 8, "section": "highlight_2", "tone": "romantic", "speed": 1.0, "pauseAfterMs": 300, "text": "印象派大师的莫奈花园、历经沧桑的巴黎圣母院，全部入内参观！"},
+  {"id": 9, "section": "highlight_3", "tone": "grand", "speed": 1.0, "pauseAfterMs": 300, "text": "还要搭金色山口快车、登上欧洲之巅少女峰，甚至带你去公元11世纪的法国慕珑酒庄，像当地贵族一样品味地道的法式美酒！"},
+  {"id": 10, "section": "comfort_traffic", "tone": "fast_and_sincere", "speed": 1.1, "pauseAfterMs": 200, "text": "出来玩，舒适度必须是顶配！太原武宿机场直接出发，太原领队全程带团，甚至连指纹都在太原录，不用来回折腾！"},
+  {"id": 11, "section": "comfort_bus", "tone": "fast_and_sincere", "speed": 1.1, "pauseAfterMs": 200, "text": "巴士更绝：市场独家26座陆地公务舱大巴，125度倾斜躺坐，自带人体工学腰腿托和车载充电，拉车就像躺在云端！"},
+  {"id": 12, "section": "comfort_hotel", "tone": "fast_and_sincere", "speed": 1.1, "pauseAfterMs": 500, "text": "住宿同样讲究：巴黎连续3晚连住不挪行李，瑞士升级一晚高端湖景或木屋酒店！"},
+  {"id": 13, "section": "food_info", "tone": "confident_and_reassuring", "speed": 1.05, "pauseAfterMs": 200, "text": "吃腻了粗茶淡饭？我们全程六菜一汤，重磅升级三大特色餐：少女峰山顶午餐、威尼斯墨鱼面，还有大名鼎鼎的佛罗伦萨丁骨牛排！"},
+  {"id": 14, "section": "service_standard", "tone": "confident_and_reassuring", "speed": 1.05, "pauseAfterMs": 600, "text": "真正一价全含，签证费、境外司导费、酒店税全包，全程无任何强制消费，承诺推一罚十，还有拒签全退保障！"},
+  {"id": 15, "section": "cta_1", "tone": "passionate", "speed": 1.05, "pauseAfterMs": 200, "text": "8月27日黄金团期，25人VIP精品小团封顶。"},
+  {"id": 16, "section": "cta_2", "tone": "passionate", "speed": 1.05, "pauseAfterMs": 0, "text": "一次集齐雪山、艺术、古堡与蔚蓝水岸。想要太原出发详细行程表的老铁，在评论区扣法瑞意，我直接发给你！"}
+]

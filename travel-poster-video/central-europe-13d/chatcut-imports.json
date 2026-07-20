@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "mode": "session-imported",
+  "agentNext": "Registered assetIds can be edited immediately. For most editing tasks, wait only for target=transcription before transcript/caption/script-aware work. For source-frame inspection, use each import's sourcePath locally when readable. Wait for target=upload only before byte-dependent work that requires ChatCut/cloud bytes, such as export/render, pull_asset, or remote view_asset_frames when no local sourcePath is available.",
+  "count": 4,
+  "imports": [
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4",
+        "size": 5693360,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4",
+        "uploadPath": "D:\\google浏览器下载\\在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4",
+        "durationInSeconds": 22.866667,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -9.5
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 22.825011,
+          "originalFilename": "在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4",
+          "videoStreamDurationInSeconds": 22.866667
+        }
+      },
+      "result": {
+        "assetId": "4c1e455e-065b-4c36-ab7e-dd18f961b09b",
+        "assetType": "video",
+        "filename": "在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/4c1e455e-065b-4c36-ab7e-dd18f961b09b/在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/4c1e455e-065b-4c36-ab7e-dd18f961b09b/%E5%9C%A8%E7%BB%B4%E4%B9%9F%E7%BA%B3%E6%97%B6%E9%97%B4%E6%98%AF%E7%94%A8%E6%9D%A5%E6%B5%AA%E8%B4%B9%E7%9A%84_%E5%9D%90%E5%9C%A8%E7%99%BE%E5%B9%B4%E7%9A%84%E5%92%96%E5%95%A1%E9%A6%86%E9%87%8C%E5%8F%91%E4%B8%80%E4%BC%9A%E5%91%86%E7%9C%8B%E7%94%B5%E8%BD%A6%E6%85%A2%E6%82%A0%E6%82%A0%E5%9C%B0%E7%A9%BF%E8%BF%87%E5%9F%8E%E5%B8%82%E5%BF%83%E8%84%8F_%E8%BF%99%E9%87%8C%E7%9A%84%E7%A9%BA%E6%B0%94%E6%9C%89%E9%9F%B3%E7%AC%A6%E7%9A%84%E5%BD%A2.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/4c1e455e-065b-4c36-ab7e-dd18f961b09b/在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/4c1e455e-065b-4c36-ab7e-dd18f961b09b/%E5%9C%A8%E7%BB%B4%E4%B9%9F%E7%BA%B3%E6%97%B6%E9%97%B4%E6%98%AF%E7%94%A8%E6%9D%A5%E6%B5%AA%E8%B4%B9%E7%9A%84_%E5%9D%90%E5%9C%A8%E7%99%BE%E5%B9%B4%E7%9A%84%E5%92%96%E5%95%A1%E9%A6%86%E9%87%8C%E5%8F%91%E4%B8%80%E4%BC%9A%E5%91%86%E7%9C%8B%E7%94%B5%E8%BD%A6%E6%85%A2%E6%82%A0%E6%82%A0%E5%9C%B0%E7%A9%BF%E8%BF%87%E5%9F%8E%E5%B8%82%E5%BF%83%E8%84%8F_%E8%BF%99%E9%87%8C%E7%9A%84%E7%A9%BA%E6%B0%94%E6%9C%89%E9%9F%B3%E7%AC%A6%E7%9A%84%E5%BD%A2.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\在维也纳时间是用来浪费的_坐在百年的咖啡馆里发一会呆看电车慢悠悠地穿过城市心脏_这里的空气有音符的形.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4",
+        "size": 4725758,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4",
+        "uploadPath": "D:\\google浏览器下载\\布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4",
+        "durationInSeconds": 17.066667,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -8.8
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 17.042993,
+          "originalFilename": "布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4",
+          "videoStreamDurationInSeconds": 17.066667
+        }
+      },
+      "result": {
+        "assetId": "d41bc6b8-a9dc-4623-a628-18283cddaaa6",
+        "assetType": "video",
+        "filename": "布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/d41bc6b8-a9dc-4623-a628-18283cddaaa6/布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/d41bc6b8-a9dc-4623-a628-18283cddaaa6/%E5%B8%83%E6%8B%89%E6%A0%BC%E6%98%AF%E6%8D%B7%E5%85%8B%E5%85%B1%E5%92%8C%E5%9B%BD%E7%9A%84%E9%A6%96%E9%83%BD%E5%92%8C%E6%9C%80%E5%A4%A7%E7%9A%84%E5%9F%8E%E5%B8%82%E6%98%AF%E4%B8%80%E5%BA%A7%E8%91%97%E5%90%8D%E7%9A%84%E6%97%85%E6%B8%B8%E5%9F%8E%E5%B8%82%E5%B8%82%E5%86%85%E6%8B%A5%E6%9C%89%E4%B8%BA%E6%95%B0%E4%BC%97%E5%A4%9A%E7%9A%84%E5%90%84%E4%B8%AA%E5%8E%86%E5%8F%B2%E6%97%B6%E6%9C%9F%E5%90%84%E7%A7%8D%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%BB%BA%E7%AD%91.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/d41bc6b8-a9dc-4623-a628-18283cddaaa6/布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/d41bc6b8-a9dc-4623-a628-18283cddaaa6/%E5%B8%83%E6%8B%89%E6%A0%BC%E6%98%AF%E6%8D%B7%E5%85%8B%E5%85%B1%E5%92%8C%E5%9B%BD%E7%9A%84%E9%A6%96%E9%83%BD%E5%92%8C%E6%9C%80%E5%A4%A7%E7%9A%84%E5%9F%8E%E5%B8%82%E6%98%AF%E4%B8%80%E5%BA%A7%E8%91%97%E5%90%8D%E7%9A%84%E6%97%85%E6%B8%B8%E5%9F%8E%E5%B8%82%E5%B8%82%E5%86%85%E6%8B%A5%E6%9C%89%E4%B8%BA%E6%95%B0%E4%BC%97%E5%A4%9A%E7%9A%84%E5%90%84%E4%B8%AA%E5%8E%86%E5%8F%B2%E6%97%B6%E6%9C%9F%E5%90%84%E7%A7%8D%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%BB%BA%E7%AD%91.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\布拉格是捷克共和国的首都和最大的城市是一座著名的旅游城市市内拥有为数众多的各个历史时期各种风格的建筑.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "video",
+        "contentType": "video/mp4",
+        "filename": "维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4",
+        "size": 4582555,
+        "sourceType": "video",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4",
+        "uploadPath": "D:\\google浏览器下载\\维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4",
+        "durationInSeconds": 19.7,
+        "height": 1280,
+        "width": 720,
+        "hasAudioTrack": true,
+        "startTranscription": true,
+        "loudness": {
+          "channelCount": 2,
+          "sampleRate": 44100,
+          "integratedLufs": -21.9
+        },
+        "sourceManifest": {
+          "audioChannels": 2,
+          "audioSampleRate": 44100,
+          "audioStartOffsetInSeconds": 0,
+          "audioStreamDurationInSeconds": 19.667007,
+          "originalFilename": "维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4",
+          "videoStreamDurationInSeconds": 19.7
+        }
+      },
+      "result": {
+        "assetId": "398dc712-2e94-4696-ac6d-4f44a2f5613a",
+        "assetType": "video",
+        "filename": "维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/398dc712-2e94-4696-ac6d-4f44a2f5613a/维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/398dc712-2e94-4696-ac6d-4f44a2f5613a/%E7%BB%B4%E4%B9%9F%E7%BA%B3%E4%BD%8D%E4%BA%8E%E5%A4%9A%E7%91%99%E6%B2%B3%E7%95%94%E6%98%AF%E5%A5%A5%E5%9C%B0%E5%88%A9%E7%9A%84%E9%A6%96%E9%83%BD%E5%92%8C%E6%9C%80%E5%A4%A7%E7%9A%84%E5%9F%8E%E5%B8%82%E8%A2%AB%E8%AA%89%E4%B8%BA%E4%B8%96%E7%95%8C%E9%9F%B3%E4%B9%90%E4%B9%8B%E9%83%BD%E5%8F%A4%E5%85%B8%E6%B5%AA%E6%BC%AB%E7%9A%84%E8%A1%97%E9%81%93%E6%80%BB%E6%98%AF%E8%AE%A9%E4%BA%BA%E4%B8%80%E4%B8%8D%E5%B0%8F%E5%BF%83%E5%9D%A0%E5%85%A5%E7%88%B1%E6%B2%B3.mp4",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/398dc712-2e94-4696-ac6d-4f44a2f5613a/维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/video/398dc712-2e94-4696-ac6d-4f44a2f5613a/%E7%BB%B4%E4%B9%9F%E7%BA%B3%E4%BD%8D%E4%BA%8E%E5%A4%9A%E7%91%99%E6%B2%B3%E7%95%94%E6%98%AF%E5%A5%A5%E5%9C%B0%E5%88%A9%E7%9A%84%E9%A6%96%E9%83%BD%E5%92%8C%E6%9C%80%E5%A4%A7%E7%9A%84%E5%9F%8E%E5%B8%82%E8%A2%AB%E8%AA%89%E4%B8%BA%E4%B8%96%E7%95%8C%E9%9F%B3%E4%B9%90%E4%B9%8B%E9%83%BD%E5%8F%A4%E5%85%B8%E6%B5%AA%E6%BC%AB%E7%9A%84%E8%A1%97%E9%81%93%E6%80%BB%E6%98%AF%E8%AE%A9%E4%BA%BA%E4%B8%80%E4%B8%8D%E5%B0%8F%E5%BF%83%E5%9D%A0%E5%85%A5%E7%88%B1%E6%B2%B3.mp4",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "D:\\google浏览器下载\\维也纳位于多瑙河畔是奥地利的首都和最大的城市被誉为世界音乐之都古典浪漫的街道总是让人一不小心坠入爱河.mp4"
+    },
+    {
+      "metadata": {
+        "assetType": "image",
+        "contentType": "image/png",
+        "filename": "中欧三国风华_视频前景模板.png",
+        "size": 257727,
+        "sourceType": "image",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "中欧三国风华_视频前景模板.png",
+        "uploadPath": "C:\\Users\\49167\\Documents\\视频号剪辑\\travel-poster-video\\central-europe-13d\\中欧三国风华_视频前景模板.png",
+        "height": 1920,
+        "width": 1080
+      },
+      "result": {
+        "assetId": "e314ee90-347c-44bd-b21e-4b2b3c424709",
+        "assetType": "image",
+        "filename": "中欧三国风华_视频前景模板.png",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/e314ee90-347c-44bd-b21e-4b2b3c424709/中欧三国风华_视频前景模板.png",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/e314ee90-347c-44bd-b21e-4b2b3c424709/%E4%B8%AD%E6%AC%A7%E4%B8%89%E5%9B%BD%E9%A3%8E%E5%8D%8E_%E8%A7%86%E9%A2%91%E5%89%8D%E6%99%AF%E6%A8%A1%E6%9D%BF.png",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/e314ee90-347c-44bd-b21e-4b2b3c424709/中欧三国风华_视频前景模板.png",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/e314ee90-347c-44bd-b21e-4b2b3c424709/%E4%B8%AD%E6%AC%A7%E4%B8%89%E5%9B%BD%E9%A3%8E%E5%8D%8E_%E8%A7%86%E9%A2%91%E5%89%8D%E6%99%AF%E6%A8%A1%E6%9D%BF.png",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "C:\\Users\\49167\\Documents\\视频号剪辑\\travel-poster-video\\central-europe-13d\\中欧三国风华_视频前景模板.png"
+    }
+  ]
+}

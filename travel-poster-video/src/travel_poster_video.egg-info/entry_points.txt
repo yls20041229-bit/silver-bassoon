@@ -1,0 +1,2 @@
+[console_scripts]
+travel-poster-video = travel_poster_video.cli:main

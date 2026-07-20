@@ -1,0 +1,30 @@
+# Python environments and caches
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.pytest-tmp/
+
+# JavaScript dependencies and build metadata
+**/node_modules/
+**/.hyperframes/
+**/.superpowers/
+
+# Generated outputs, temporary files, and logs
+**/tmp/
+**/output/
+**/*.log
+
+# Rendered media and source audio are kept locally, not in Git
+**/*.mp4
+**/*.mov
+**/*.avi
+**/*.mkv
+**/*.webm
+**/*.wav
+**/*.mp3
+**/*.aac
+**/*.m4a
+
+# This is an independent Git project and is backed up on its own branch.
+/europe-video-project/

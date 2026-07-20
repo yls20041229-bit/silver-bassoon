@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "mode": "session-imported",
+  "agentNext": "Registered assetIds can be edited immediately. For most editing tasks, wait only for target=transcription before transcript/caption/script-aware work. For source-frame inspection, use each import's sourcePath locally when readable. Wait for target=upload only before byte-dependent work that requires ChatCut/cloud bytes, such as export/render, pull_asset, or remote view_asset_frames when no local sourcePath is available.",
+  "count": 1,
+  "imports": [
+    {
+      "metadata": {
+        "assetType": "image",
+        "contentType": "image/png",
+        "filename": "中欧三国风华_参考片同款前景_v9_金色舒展排版版.png",
+        "size": 428611,
+        "sourceType": "image",
+        "transcodeReason": "source accepted",
+        "transcoded": false,
+        "uploadFilename": "中欧三国风华_参考片同款前景_v9_金色舒展排版版.png",
+        "uploadPath": "C:\\Users\\49167\\Documents\\视频号剪辑\\travel-poster-video\\central-europe-13d\\中欧三国风华_参考片同款前景_v9_金色舒展排版版.png",
+        "height": 1920,
+        "width": 1080
+      },
+      "result": {
+        "assetId": "f6d8b536-07e4-4c1b-83ab-2d0c452ef854",
+        "assetType": "image",
+        "filename": "中欧三国风华_参考片同款前景_v9_金色舒展排版版.png",
+        "remoteFileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/f6d8b536-07e4-4c1b-83ab-2d0c452ef854/中欧三国风华_参考片同款前景_v9_金色舒展排版版.png",
+        "remoteUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/f6d8b536-07e4-4c1b-83ab-2d0c452ef854/%E4%B8%AD%E6%AC%A7%E4%B8%89%E5%9B%BD%E9%A3%8E%E5%8D%8E_%E5%8F%82%E8%80%83%E7%89%87%E5%90%8C%E6%AC%BE%E5%89%8D%E6%99%AF_v9_%E9%87%91%E8%89%B2%E8%88%92%E5%B1%95%E6%8E%92%E7%89%88%E7%89%88.png",
+        "transcription": {
+          "status": "skipped"
+        },
+        "action": "finalize_asset_upload",
+        "upload": {
+          "byteReady": true,
+          "fileKey": "users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/f6d8b536-07e4-4c1b-83ab-2d0c452ef854/中欧三国风华_参考片同款前景_v9_金色舒展排版版.png",
+          "readUrl": "https://chatcut-production-mainbucketbucket-oxvbnfsx.s3.us-east-1.amazonaws.com/users/XgBSCBnr6QSSXQh0ynEBXTNxMO9h247E/projects/db574398-cadc-417d-8062-83f7fccc4241/assets/image/f6d8b536-07e4-4c1b-83ab-2d0c452ef854/%E4%B8%AD%E6%AC%A7%E4%B8%89%E5%9B%BD%E9%A3%8E%E5%8D%8E_%E5%8F%82%E8%80%83%E7%89%87%E5%90%8C%E6%AC%BE%E5%89%8D%E6%99%AF_v9_%E9%87%91%E8%89%B2%E8%88%92%E5%B1%95%E6%8E%92%E7%89%88%E7%89%88.png",
+          "status": "ready"
+        }
+      },
+      "sourcePath": "C:\\Users\\49167\\Documents\\视频号剪辑\\travel-poster-video\\central-europe-13d\\中欧三国风华_参考片同款前景_v9_金色舒展排版版.png"
+    }
+  ]
+}

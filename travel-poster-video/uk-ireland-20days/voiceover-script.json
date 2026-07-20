@@ -1,0 +1,14 @@
+[
+  {"id": 1, "tone": "firm_and_composed", "rate": "+15%", "pitch": "-3Hz", "volume": "+10%", "pauseAfterMs": 450, "text": "如果你年收入少于50万，就不用看了；如果你没有20天的时间，也不用看了。"},
+  {"id": 2, "tone": "confident", "rate": "+20%", "pitch": "-2Hz", "volume": "+6%", "pauseAfterMs": 450, "text": "因为接下来这趟旅程，是专门为国内那1%、既有财富、又有闲暇，还对旅行品质挑剔到极致的人准备的。"},
+  {"id": 3, "tone": "grand", "rate": "+25%", "pitch": "-2Hz", "volume": "+3%", "pauseAfterMs": 350, "text": "整整20天，一次性横跨英格兰、苏格兰、北爱尔兰，直至爱尔兰全境。我们不走马观花，只去天花板。"},
+  {"id": 4, "tone": "powerful", "rate": "+25%", "pitch": "+1Hz", "volume": "+4%", "pauseAfterMs": 300, "text": "普通的旅行叫打卡，而我们的这趟旅行，是一场含金量极高的人生远征。"},
+  {"id": 5, "tone": "grand", "rate": "+25%", "pitch": "-1Hz", "volume": "+3%", "pauseAfterMs": 250, "text": "我们带你走遍温莎城堡等5大顶级皇家宫殿，深度包揽丘吉尔庄园与查兹沃斯庄园，真正走进日不落帝国的贵族活态史诗；"},
+  {"id": 6, "tone": "immersive", "rate": "+25%", "pitch": "-1Hz", "volume": "+2%", "pauseAfterMs": 450, "text": "去牛津、剑桥追寻天才的足迹，去莫赫悬崖的决绝断崖前直面大西洋，再去银石赛道领略速度美学。"},
+  {"id": 7, "tone": "confident", "rate": "+25%", "pitch": "+1Hz", "volume": "+4%", "pauseAfterMs": 250, "text": "既然是顶级玩家的旅程，服务自然要拉满。我们绝封16人纯玩小团，全程保证1人2座。"},
+  {"id": 8, "tone": "sincere", "rate": "+25%", "pitch": "+0Hz", "volume": "+2%", "pauseAfterMs": 250, "text": "为了拒绝长途拉车，直接配置内陆双飞加英国高铁。全程当地四星起步，更升级一晚高奢五星级酒店。"},
+  {"id": 9, "tone": "elegant", "rate": "+25%", "pitch": "-1Hz", "volume": "+2%", "pauseAfterMs": 450, "text": "从风靡伦敦的龙虾汉堡到正统的英式下午茶，7大绝赞特色美食，把仪式感做到极致。"},
+  {"id": 10, "tone": "passionate", "rate": "+25%", "pitch": "+2Hz", "volume": "+4%", "pauseAfterMs": 250, "text": "黄金团期，锁定在2026年9月9日出发。因为标准极高，为了保证体验，名额极其有限。"},
+  {"id": 11, "tone": "confident", "rate": "+25%", "pitch": "+0Hz", "volume": "+3%", "pauseAfterMs": 180, "text": "如果你符合条件，且正在寻找一场能聊一辈子的终极旅程，在评论区留下20天，或者直接私信我。"},
+  {"id": 12, "tone": "resolute", "rate": "+22%", "pitch": "-1Hz", "volume": "+5%", "pauseAfterMs": 0, "text": "我把这份天花板级别的20天超详细行程单，单独发给你。"}
+]

@@ -1,0 +1,29 @@
+{
+  "templateRef": "c9fec603-8d6b-4a0d-ab5c-eb25d8e76d34_2",
+  "layers": {
+    "mainTitle": {"type": "text_glow_orange", "content": "法国+瑞士+意大利"},
+    "subTitle": {"type": "text_banner_white", "content": "法国、瑞士、意大利"},
+    "badgeBar": {
+      "type": "flex_row_green_badge",
+      "hasWarningIcon": true,
+      "items": ["巴黎-罗马双点直飞", "全国联运", "25人精品团"]
+    },
+    "tourSchedule": {
+      "type": "highlight_group",
+      "dateText": "出发团期：8月27日",
+      "durationText": "12天"
+    },
+    "leftFloatingSpecs": {
+      "type": "list_white_bold",
+      "items": ["独家26座陆地公务舱", "3顿顶级特色美食", "全程3-4星+升级1晚湖景/木屋酒店"]
+    },
+    "yellowTransparentBox": {
+      "type": "content_container_yellow_alpha",
+      "sections": [
+        {"id": 1, "title": "法兰西深度浪漫", "colorTheme": "red_square_bullet", "details": "卢浮宫(双宫VIP通道+人工讲解)+凡尔赛宫(含门票讲解)+莫奈花园入内+巴黎圣母院入内+塞纳河游船+巴黎一整天自由活动+慕珑酒庄品法式美酒"},
+        {"id": 2, "title": "瑞士顶流湖光山色", "colorTheme": "red_square_bullet", "details": "阿尔卑斯皇后-少女峰(含山顶午餐)+景观列车-金色山口快车+邂逅世外桃源-因特拉肯&卢塞恩漫步"},
+        {"id": 3, "title": "意大利文艺复兴之光", "colorTheme": "red_square_bullet", "details": "水城风情-贡多拉游船漫游威尼斯+徐志摩笔下翡冷翠-佛罗伦萨+赫本足迹-罗马市区深度游(斗兽场外观&古罗马广场&万神殿&西班牙阶梯)+打卡奇迹比萨斜塔"}
+      ]
+    }
+  }
+}
